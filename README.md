@@ -6,7 +6,9 @@ A free, top-down pixel art sandbox made by Elgade Studio.
 
 Nothing to download yet. The first version will be on the [releases page](https://github.com/Elgade5/pokeorb-releases/releases).
 
-When it is there: download `PokeOrb-RPG-windows.zip`, extract it, and open `PokeOrb RPG.exe`. The game updates itself after that, and only downloads what changed.
+When it is there: download `PokeOrb-RPG-Setup.exe` and open it. The game updates itself after that, and only downloads what changed.
+
+Prefer no installer? Take `PokeOrb-RPG-windows.zip`, extract it, and open `PokeOrb RPG.exe`.
 
 The other files of a release are for the game's own updates. You do not need them.
 
